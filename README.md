@@ -1,6 +1,6 @@
 # agy-models
 
-Self-contained single-file `.gltf` models (embedded base64 textures/buffers + editable `extras` behavior config + `KHR_lights_punctual` lighting):
+Self-contained single-file `.gltf` models (embedded base64 textures/buffers + editable `extras` config + `KHR_lights_punctual` / animations):
 
 - `MaoMao/MaoMao.gltf` — Chibi Maomao (static T-pose)
 - `MaoMao/MaoMao_rigged.gltf` — Chibi Maomao (26-bone rigged skeleton + skinned meshes)
@@ -10,5 +10,6 @@ Self-contained single-file `.gltf` models (embedded base64 textures/buffers + ed
 - `Y300/emerald_green_screen_off.gltf`
 - `Y300/phantom_purple_screen_on.gltf`
 - `Y300/phantom_purple_screen_off.gltf`
-
-Each `.gltf` file can be edited directly in any text editor (`extras` for behavior/Aura Light gradient/screen/variant, `KHR_lights_punctual` for emitted Aura Light color & intensity, and `materials` for PBR look).
+- `iPhoneDuo/iPhoneDuo_Natural.gltf` — Foldable 3-display iPhone Duo (Natural Titanium, `FoldCycle` animation, editable `Screen_Inner_Left` / `Screen_Inner_Right` / `Screen_Outer_Cover`)
+- `iPhoneDuo/iPhoneDuo_Desert.gltf` — Foldable 3-display iPhone Duo (Desert Titanium)
+- `iPhoneDuo/iPhoneDuo_Black.gltf` — Foldable 3-display iPhone Duo (Space Black Titanium)
