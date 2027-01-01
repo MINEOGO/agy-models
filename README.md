@@ -4,6 +4,8 @@ A collection of lightweight, studio-grade, self-contained **`.gltf`** 3D models 
 
 Every file is a **single-file JSON `.gltf`** with embedded base64 textures/buffers, PBR `MeshStandardMaterial` definitions, `extras` configuration metadata, and extensions (`KHR_lights_punctual` / animations) so you can customize looks and behavior directly inside one file.
 
+![agy-models 3D Showcase](./All_33_Models_Showcase.png)
+
 ## Models
 
 | Directory | Files | Description |
